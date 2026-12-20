@@ -1,4 +1,4 @@
-﻿# 轉盤控制器 (Wheel Controller Ext)
+﻿# 轉盤老千 (Wheel Controller Ext)
 
 在 `https://stopstoptalking.github.io/*` 網頁中攔截 `Math.random()`，透過鍵盤快捷鍵靜默切換自訂的隨機數區間，無任何網頁懸浮面板。
 
