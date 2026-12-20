@@ -12,7 +12,7 @@
 ## 下載與安裝
 
 1. 點擊本頁面右上方綠色 **Code** 按鈕 → **Download ZIP**，並將檔案解壓縮。
-   （或使用指令：`git clone https://github.com/wellcc113/wheel-controller-ext.git`）
+   （若本機有安裝 Git ，可使用指令：`git clone https://github.com/wellcc113/wheel-controller-ext.git`）
 2. 在瀏覽器網址列輸入：
    - Edge：`edge://extensions/`
    - Chrome：`chrome://extensions/`
