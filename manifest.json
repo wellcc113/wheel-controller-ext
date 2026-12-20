@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "轉盤隨機控制器",
+  "version": "2.1",
+  "description": "於 stopstoptalking.github.io 劫持 Math.random，透過 F1~F12 靜默切換自訂區間",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "轉盤隨機控制器設定"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://stopstoptalking.github.io/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://stopstoptalking.github.io/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

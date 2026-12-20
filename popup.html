@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      width: 300px; margin: 0; padding: 12px;
+      background: #1e1e1e; color: #e5e5e5; font-size: 13px;
+    }
+    h3 { margin: 0 0 8px; font-size: 14px; display: flex; justify-content: space-between; align-items: center; }
+    .hint { color: #9ca3af; font-size: 11px; margin-bottom: 10px; line-height: 1.4; }
+    .gen-bar {
+      display: flex; gap: 6px; align-items: center;
+      background: #2a2a2a; padding: 8px; border-radius: 6px; margin-bottom: 10px;
+    }
+    .gen-bar input {
+      width: 48px; padding: 4px 6px; border: 1px solid #444;
+      background: #1a1a1a; color: #fff; border-radius: 4px; text-align: center;
+    }
+    button {
+      background: #0078d4; color: #fff; border: none; border-radius: 4px;
+      padding: 5px 10px; cursor: pointer; font-size: 12px;
+    }
+    button:hover { background: #1084d9; }
+    button.secondary { background: #3a3a3a; }
+    button.secondary:hover { background: #4a4a4a; }
+    .list { display: flex; flex-direction: column; gap: 4px; max-height: 320px; overflow-y: auto; }
+    .row {
+      display: grid; grid-template-columns: 44px 1fr 48px; gap: 6px; align-items: center;
+      padding: 3px 6px; border-radius: 4px; background: #262626;
+    }
+    .key-label { font-weight: 600; color: #93c5fd; font-size: 12px; }
+    .row input {
+      width: 100%; padding: 3px 6px; border: 1px solid #444;
+      background: #181818; color: #fff; border-radius: 4px; font-size: 12px;
+    }
+    .range-tip { font-size: 11px; color: #9ca3af; text-align: right; }
+    .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+    #status { font-size: 11px; color: #4ade80; }
+  </style>
+</head>
+<body>
+  <h3>轉盤快捷鍵設定 <span style="font-size:11px;color:#9ca3af;">Esc = 恢復隨機</span></h3>
+  <div class="hint">
+    僅限 <b>stopstoptalking.github.io</b>。<br>
+    單按 <b>F1～F12</b> 鎖定數值（<b>0 ～ 0.999</b>，留空不綁定）。
+  </div>
+
+  <div class="gen-bar">
+    <span>輪盤共</span>
+    <input id="segCount" type="number" min="2" max="12" value="6" />
+    <span>格</span>
+    <button id="autoFill" style="flex:1;">一鍵均分填入中點</button>
+  </div>
+
+  <div id="list" class="list"></div>
+
+  <div class="footer">
+    <button id="clearAll" class="secondary">全部清空</button>
+    <span id="status"></span>
+    <button id="saveBtn">儲存套用</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
