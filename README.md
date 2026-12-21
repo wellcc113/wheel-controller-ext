@@ -1,4 +1,4 @@
-﻿# 轉盤老千 (Wheel Controller Ext)
+﻿# 轉盤隨機控制器 (Wheel Controller Ext)
 
 在 `https://stopstoptalking.github.io/*` 網頁中攔截 `Math.random()`，透過鍵盤快捷鍵靜默切換自訂的隨機數區間，無任何網頁懸浮面板。
 
@@ -12,12 +12,12 @@
 ## 下載與安裝
 
 1. 點擊本頁面右上方綠色 **Code** 按鈕 → **Download ZIP**，並將檔案解壓縮。
-   （若本機有安裝 Git ，可使用指令：`git clone https://github.com/wellcc113/wheel-controller-ext.git`）
+   （或使用指令：`git clone https://github.com/wellcc113/wheel-controller-ext.git`）
 2. 在瀏覽器網址列輸入：
    - Edge：`edge://extensions/`
    - Chrome：`chrome://extensions/`
 3. 開啟右上角（或左側欄）的 **「開發人員模式」**。
-4. 點擊 **「載入解壓縮的擴充功能」**，選取解壓縮後的資料夾。
+4. 點擊 **「載入解壓縮的擴充功能」**，選取解壓縮資料夾裡面的 **`extension`** 子資料夾（**不要**選取最外層的倉庫根目錄）。
 5. 建議點擊右上角拼圖圖示，將 **「轉盤隨機控制器」** 釘選到工具列，方便隨時調整設定。
 
 ## 使用方式
